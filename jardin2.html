@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Optimización de Riego con IA</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f1f8e9;
+      color: #333;
+    }
+    header {
+      background-color: #388e3c;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #2e7d32;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background-color: #1b5e20;
+    }
+    section {
+      display: none;
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+    section.active {
+      display: block;
+    }
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Propuesta de Mejora con Inteligencia Artificial</h1>
+    <p>Optimización del riego mediante Machine Learning</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showSection('inicio')">Inicio</a>
+    <a href="#" onclick="showSection('funcionamiento')">Funcionamiento</a>
+    <a href="#" onclick="showSection('beneficios')">Beneficios</a>
+    <a href="#" onclick="showSection('contacto')">Contacto</a>
+  </nav>
+
+  <section id="inicio" class="active">
+    <h2>🌱 Bienvenido</h2>
+    <p>Este proyecto busca mejorar el consumo de agua en sistemas de riego aplicando inteligencia artificial. Usamos Machine Learning para analizar datos y predecir los mejores momentos para regar.</p>
+  </section>
+
+  <section id="funcionamiento">
+    <h2>🧠 Funcionamiento del Sistema</h2>
+    <ul>
+      <li>Recopilación de datos: humedad, clima, tipo de cultivo.</li>
+      <li>Entrenamiento del modelo de IA con algoritmos de predicción.</li>
+      <li>Generación de recomendaciones personalizadas.</li>
+      <li>Visualización de resultados en una interfaz web.</li>
+    </ul>
+  </section>
+
+  <section id="beneficios">
+    <h2>💧 Beneficios</h2>
+    <ul>
+      <li>Reducción del consumo de agua hasta un 30%.</li>
+      <li>Mayor eficiencia en el riego agrícola.</li>
+      <li>Adaptación a condiciones climáticas cambiantes.</li>
+      <li>Acceso fácil a recomendaciones desde cualquier dispositivo.</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>📬 Contacto</h2>
+    <p>¿Tienes sugerencias o deseas colaborar? Escríbenos a:</p>
+    <p><strong>gmail.com</strong></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Proyecto de Optimización de Riego con IA | Miguel</p>
+  </footer>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
